@@ -1,0 +1,8 @@
+2026-12-09T08:00:01Z INFO User anas logged in from 192.0.2.10
+2026-12-09T08:02:14Z WARN Multiple authentication attempts from 198.51.100.23
+2026-12-09T08:02:18Z ERROR FAILED LOGIN for user admin from 198.51.100.23
+2026-12-09T08:02:21Z ERROR FAILED LOGIN for user root from 198.51.100.23
+2026-12-09T08:05:00Z INFO Session closed for 192.0.2.10
+2026-12-09T08:08:41Z WARN Unusual access pattern from 203.0.113.77
+2026-12-09T08:10:02Z ERROR Database connection reset
+2026-12-09T08:11:09Z INFO Health check passed
